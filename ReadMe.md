@@ -22,7 +22,7 @@
 - 🔐 REST APIs, Authentication, RBAC
 - 🐳 Docker, PostgreSQL, Redis
 - 🤖 Learning AI-powered backend systems
-- 📍 Bengaluru, India
+- 📍 India
 
 ## 🌱 Current Focus
 
